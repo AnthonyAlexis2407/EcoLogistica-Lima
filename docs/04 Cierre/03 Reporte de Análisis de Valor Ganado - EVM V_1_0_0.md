@@ -39,13 +39,13 @@ El avance real (94,4 %) está cerca de lo planificado y por encima de lo gastado
 
 ## 4. Estimaciones a la Conclusión (EAC)
 
-- **Fórmula 1 (EAC = BAC / CPI):** 22.469,00 ÷ 1,051 = **S/ 80.152,20**
-- **Fórmula 2 (EAC = BAC / (CPI × SPI)):** 22.469,00 ÷ (1,051 × 0,944) = **S/ 84.910,09**
-- **Fórmula 3 (EAC = AC + [(BAC - EV) / (CPI × SPI)]):** 20.176,24 + (22.469,00 − 21.209,96) ÷ (1,051 × 0,944) = **S/ 80.418,82**
-- **EAC Seleccionado, Justificación y Explicación:** **S/ 80.418,82 (fórmula 3)**.
+- **Fórmula 1 (EAC = BAC / CPI):** 84.258,75 ÷ 1,051 = **S/ 80.152,21**
+- **Fórmula 2 (EAC = BAC / (CPI × SPI)):** 84.258,75 ÷ (1,051 × 0,944) = **S/ 84.910,10**
+- **Fórmula 3 (EAC = AC + [(BAC - EV) / (CPI × SPI)]):** 75.660,92 + (84.258,75 − 79.537,35) ÷ (1,051 × 0,944) = **S/ 80.418,81**
+- **EAC Seleccionado, Justificación y Explicación:** **S/ 80.418,81 (fórmula 3)**.
   - **Por qué esa fórmula:** el trabajo que falta (la infraestructura de pago para EN-003 y EN-006) no se hará con la eficiencia observada hasta ahora, porque su costo es de la plataforma y no de horas del equipo. La fórmula 3 suma lo gastado y estima lo que falta con los dos índices, lo que es más prudente que la fórmula 1 sin llegar al extremo de la fórmula 2.
-  - **Por qué no las otras:** la fórmula 1 supone que el CPI de 1,051 se mantiene y subestima el costo restante; la fórmula 2 reparte todo el BAC con ambos índices y proyecta S/ 84.910,09, S/ 651,34 sobre el BAC, un escenario que la reserva de contingencia cubre.
-  - **Lectura:** S/ 80.418,82 significa **ETC = S/ 4.757,93** por gastar y **VAC = +S/ 3.839,93** (se termina por debajo del BAC). El **TCPI** necesario con el presupuesto restante (S/ 8.597,85) es 0,549 = 1.259,04 ÷ 2.292,76: el proyecto puede terminar con holgura.
+  - **Por qué no las otras:** la fórmula 1 supone que el CPI de 1,051 se mantiene y subestima el costo restante; la fórmula 2 reparte todo el BAC con ambos índices y proyecta S/ 84.910,10, S/ 651,35 sobre el BAC, un escenario que la reserva de contingencia cubre.
+  - **Lectura:** S/ 80.418,81 significa **ETC = S/ 4.757,89** por gastar y **VAC = +S/ 3.839,94** (se termina por debajo del BAC). El **TCPI** necesario con el presupuesto restante (S/ 8.597,83) es 0,549 = 4.721,40 ÷ 8.597,83: el proyecto puede terminar con holgura.
 
 ## 5. Supuestos declarados
 
