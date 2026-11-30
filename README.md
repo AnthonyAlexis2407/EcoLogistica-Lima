@@ -30,7 +30,7 @@ docs/
     Sprint 4/           revisión, retrospectiva, Playwright, usabilidad (SUS), guía de despliegue, matriz de cumplimiento y estudio de algoritmos
     reduccion del impacto ambiental/   informe Green IT y estándares de ingeniería de software
   04 Cierre/            siete documentos de gestión y cierre del proyecto (estado, variación, EVM, tableros, radiadores, final y lecciones)
-  05 Video proyecto/    guion del video y el video MP4 de 5 minutos
+  05 Video proyecto/    enlace al video del proyecto (5 minutos)
 src/
   backend/              API FastAPI (Python) y sus pruebas (tests/)
   frontend/             interfaz React + TypeScript + Vite; pruebas E2E en e2e/ y playwright.config.ts
@@ -123,7 +123,7 @@ Carpeta `docs/04 Cierre/`; cada documento enlaza de regreso a este README. Fecha
 
 ## Fase 05: Video del proyecto
 
-- [Guion del video](docs/05%20Video%20proyecto/Guion%20del%20video.md): estructura minuto a minuto (1 minuto de presentación y 4 de demostración) y lista de verificación. El archivo `.mp4` va en esa misma carpeta.
+- [Video del proyecto](docs/05%20Video%20proyecto/README.md): enlace para ver el video de 5 minutos (1 de presentación de la idea y 4 de demostración funcional) alojado en Google Drive, con la documentación relacionada.
 
 ## Reducción del impacto ambiental (Green IT)
 

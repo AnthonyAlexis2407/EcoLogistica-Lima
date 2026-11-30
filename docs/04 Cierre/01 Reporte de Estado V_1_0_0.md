@@ -54,7 +54,7 @@
 
 - **Logros/Entregables planificados para el próximo periodo (29/11/2026 al 30/11/2026):**
   - Sustentación final del 30/11/2026: 10 minutos de gestión y cierre y 10 minutos de demostración técnica.
-  - Video MP4 de 5 minutos (1 minuto de presentación de la idea y 4 de demostración funcional) en `docs/05 Video proyecto`.
+  - Video MP4 de 5 minutos (1 minuto de presentación de la idea y 4 de demostración funcional) publicado en Google Drive; el enlace está en [Video del proyecto](../05%20Video%20proyecto/README.md).
   - Fusionar el Pull Request del cierre y apuntar el servicio de Render a la rama `main`.
   - Completar la tabla de la demostración con el docente y registrar la aceptación de las historias.
 - **Costos planificados para el próximo periodo:** S/ 1.719,56 estimados, correspondientes a 2 días a la dedicación planificada (S/ 6.018,49 por semana).
