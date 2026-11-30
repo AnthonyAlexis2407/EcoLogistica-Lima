@@ -12,11 +12,11 @@
 
 | Métrica / Indicador | Periodo Actual | Acumulado Periodo Actual | Acumulado Periodo Anterior |
 |---|---|---|---|
-| **Valor Planificado (PV)** | S/ 15.980,10 | S/ 84.258,75 | S/ 68.278,65 |
-| **Valor Ganado (EV)** | S/ 69.731,36 | S/ 79.537,35 | S/ 9.805,99 |
-| **Costo Real (AC)** | S/ 33.531,53 | S/ 75.660,90 | S/ 42.129,38 |
-| **Variación del Cronograma (SV = EV - PV)** | +S/ 53.751,26 | −S/ 4.721,40 | −S/ 58.472,66 |
-| **Variación del Costo (CV = EV - AC)** | +S/ 36.199,84 | +S/ 3.876,45 | −S/ 32.323,39 |
+| **Valor Planificado (PV)** | S/ 15.980,11 | S/ 84.258,75 | S/ 68.278,64 |
+| **Valor Ganado (EV)** | S/ 69.731,38 | S/ 79.537,35 | S/ 9.805,98 |
+| **Costo Real (AC)** | S/ 33.531,54 | S/ 75.660,92 | S/ 42.129,38 |
+| **Variación del Cronograma (SV = EV - PV)** | +S/ 53.751,27 | −S/ 4.721,40 | −S/ 58.472,67 |
+| **Variación del Costo (CV = EV - AC)** | +S/ 36.199,84 | +S/ 3.876,44 | −S/ 32.323,40 |
 | **Índice de Desempeño del Cronograma (SPI = EV / PV)** | 4,364 | 0,944 | 0,144 |
 | **Índice de Desempeño del Costo (CPI = EV / AC)** | 2,080 | 1,051 | 0,233 |
 
@@ -35,7 +35,7 @@ El avance real (94,4 %) está cerca de lo planificado y por encima de lo gastado
 - **Causa raíz de la variación del cronograma:** 1) la ruta crítica (spike EN-001 → motor de rutas → mapa y dashboard) no tuvo presupuesto de tiempo hasta el Sprint 4; 2) el trabajo de calidad, seguridad, rendimiento, pruebas E2E y despliegue (Sprints 3 y 4) no figura en los 116 puntos del backlog y, por la regla de crédito, no suma valor ganado; 3) las herramientas locales (Docker con poca memoria, rutas largas en Windows, cobertura mal medida en CI) añadieron esperas. El SPI pasó de 0,144 a 0,944 cuando el Sprint 4 aplicó el esfuerzo a la ruta crítica y al resto del alcance.
 - **Impacto en el cronograma:** el alcance se completó el 28/11/2026, antes de la sustentación del 30/11/2026. Quedan **6,5 puntos sin ganar**: la mitad pendiente de EN-003 (failover automático, 5 puntos) y de EN-006 (escalado horizontal, 8 puntos), que cumplen su medida con dos instancias en pruebas pero no en la nube gratuita. Cerrarlos exige un plan de pago de la plataforma, no más desarrollo.
 - **Causa raíz de la variación del costo:** con el costo estimado por tiempo (dedicación planificada constante), el CPI de 1,051 indica que el valor entregado superó al costo del tiempo transcurrido. No es una ganancia medida en horas.
-- **Impacto en el presupuesto:** el costo estimado, S/ 75.660,90, no excede el BAC y la reserva de contingencia (S/ 10.111,05) sigue intacta.
+- **Impacto en el presupuesto:** el costo estimado, S/ 75.660,92, no excede el BAC y la reserva de contingencia (S/ 10.111,05) sigue intacta.
 
 ## 4. Estimaciones a la Conclusión (EAC)
 

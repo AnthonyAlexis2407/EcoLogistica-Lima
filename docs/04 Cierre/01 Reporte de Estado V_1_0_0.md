@@ -45,8 +45,8 @@
 
 ## 3. Información de Costos
 
-- **Fondos ejecutados en este periodo:** S/ 33.531,53 estimados para el Sprint 4. El acumulado estimado es **S/ 75.660,90**, el 89,8 % del presupuesto hasta la conclusión (BAC) de S/ 84.258,75.
-- **Causa raíz de la variación (mano de obra, materiales o estimaciones):** el costo se estima con la dedicación planificada constante (BAC × semanas transcurridas ÷ 14 semanas) porque no existe bitácora de horas. La variación de costo acumulada es **+S/ 3.876,45** (CPI 1,051): el valor ganado, S/ 79.537,35, es el 94,4 % del BAC con el 89,8 % del costo. En el periodo, el Sprint 4 ganó S/ 69.731,36 con un costo estimado de S/ 33.531,53 (CPI del periodo 2,080), porque concentró la implementación de casi todo el alcance.
+- **Fondos ejecutados en este periodo:** S/ 33.531,54 estimados para el Sprint 4. El acumulado estimado es **S/ 75.660,92**, el 89,8 % del presupuesto hasta la conclusión (BAC) de S/ 84.258,75.
+- **Causa raíz de la variación (mano de obra, materiales o estimaciones):** el costo se estima con la dedicación planificada constante (BAC × semanas transcurridas ÷ 14 semanas) porque no existe bitácora de horas. La variación de costo acumulada es **+S/ 3.876,44** (CPI 1,051): el valor ganado, S/ 79.537,35, es el 94,4 % del BAC con el 89,8 % del costo. En el periodo, el Sprint 4 ganó S/ 69.731,38 con un costo estimado de S/ 33.531,54 (CPI del periodo 2,080), porque concentró la implementación de casi todo el alcance.
 - **Impacto en el presupuesto general o reserva de contingencia:** el costo estimado no supera el presupuesto aprobado. La reserva de contingencia de S/ 10.111,05 (12 %) no se usó. La estimación a la conclusión es **S/ 80.418,81** (EAC), S/ 3.839,94 por debajo del BAC.
 - **Acciones correctivas o preventivas planificadas:** registrar las horas reales por integrante y sprint desde la primera iteración del próximo proyecto; mantener la reserva intacta; presupuestar aparte el plan de pago de la plataforma (base de datos y varias instancias), que hoy es gratuito y no forma parte del BAC.
 
